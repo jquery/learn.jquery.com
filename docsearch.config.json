@@ -1,0 +1,40 @@
+{
+  "index_name": "learn_jquery_com",
+  "start_urls": [
+    { "url": "https://learn.jquery.com", "page_rank": 10 }
+  ],
+  "sitemap_urls": [
+    "https://learn.jquery.com/wp-sitemap.xml"
+  ],
+  "stop_urls": [
+    ".com/category/",
+    ".com/author/"
+  ],
+  "selectors": {
+    "default": {
+      "lvl0": {
+        "selector": "#chapter-listing li.active > a",
+        "global": true,
+        "default_value": "Documentation"
+      },
+      "lvl1": "#content h1",
+      "lvl2": "#content h2",
+      "lvl3": "#content h3",
+      "lvl4": "#content h4",
+      "lvl5": "#content h5",
+      "text": "#content p, #content li, #content tr"
+    }
+  },
+  "custom_settings": {
+    "token_separators": ["_", "-", "."]
+  },
+  "selectors_exclude": [
+    ".icon-link.toc-link",
+    "[class^=toclevel]",
+    "#toctitle",
+    ".post-heirarchy",
+    ".entry-meta"
+  ],
+  "min_indexed_level": 2,
+  "scrape_start_urls": false
+}
