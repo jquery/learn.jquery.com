@@ -1,5 +1,5 @@
 {
-  "index_name": "learn_jquery_com",
+  "index_name": "jquery_learn",
   "start_urls": [
     { "url": "https://learn.jquery.com", "page_rank": 10 }
   ],
